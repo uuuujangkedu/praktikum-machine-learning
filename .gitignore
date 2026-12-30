@@ -1,0 +1,11 @@
+# Jupyter checkpoints & caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Large raw datasets (>100 MB, excluded from GitHub — see README for download links)
+creditcard.csv
+01-clustering-and-anomaly-detection/network-traffic-anomaly-detection/input/
+*.gz
